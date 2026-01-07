@@ -1,7 +1,7 @@
 // * Assegnazione Variabili
 const kilometriUtente = document.getElementById("chilometriUtente");
 const under18 = document.getElementById("radioDefault1");
-const over65 = document.getElementById("radioDefault2");
+const over65 = document.getElementById("radioDefault3");
 const calcola = document.getElementById("btn");
 const costoBiglietto = document.getElementById("costoBiglietto");
 
@@ -13,11 +13,11 @@ calcola.addEventListener("click", (e) => {
 
   if (under18.checked) {
     let scontoUnder18 = prezzoAlKm * 0.8;
-    costoBiglietto.textContent = scontoUnder18 + '€';
+    costoBiglietto.textContent = scontoUnder18 + "€";
   } else if (over65.checked) {
     let scontoOver65 = prezzoAlKm * 0.6;
-    costoBiglietto.textContent = scontoOver65 + '€';
+    costoBiglietto.textContent = scontoOver65 + "€";
   } else {
-    costoBiglietto.textContent = prezzoAlKm + '€';
+    costoBiglietto.textContent = prezzoAlKm + "€";
   }
 });
